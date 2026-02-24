@@ -1,4 +1,0 @@
-2026-02-13T06:05:46.107Z [INFO]: ::1 - - [13/Feb/2026:06:05:46 +0000] "POST /add HTTP/1.1" 200 41 "-" "PostmanRuntime/7.51.1"
-2026-02-13T06:15:38.910Z [INFO]: ::1 - - [13/Feb/2026:06:15:38 +0000] "PUT /completelyUpdate/3 HTTP/1.1" 200 39 "-" "PostmanRuntime/7.51.1"
-2026-02-13T06:15:52.221Z [INFO]: ::1 - - [13/Feb/2026:06:15:52 +0000] "GET /StudentDetails HTTP/1.1" 200 41 "-" "PostmanRuntime/7.51.1"
-2026-02-13T06:16:02.795Z [INFO]: ::1 - - [13/Feb/2026:06:16:02 +0000] "PUT /completelyUpdate/5 HTTP/1.1" 200 42 "-" "PostmanRuntime/7.51.1"
